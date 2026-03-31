@@ -1,0 +1,42 @@
+.full-width {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+mat-card {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.section {
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+}
+
+/* Reduce Angular Material spacing */
+.mat-mdc-form-field {
+  font-size: 13px;
+}
+
+.mat-mdc-text-field-wrapper {
+  height: 48px !important;
+}
+
+.mat-mdc-form-field-infix {
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+}
+
+.mat-mdc-form-field-subscript-wrapper {
+  margin-top: 2px;
+  min-height: 16px;   // small space for error
+}
+
+.review-item {
+  margin-bottom: 12px;
+}
+
+.add-review-btn {
+  margin-bottom: 16px;   // 👈 space below button
+}
